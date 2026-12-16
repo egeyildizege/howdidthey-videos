@@ -4,7 +4,7 @@ from PIL import Image
 NM={'HANDLE':'HANDLE','ROOF':'CANOPY','CHARGE':'CHARGE','ROCKET':'ROCKET','MINI CHUTE':'MINI CHUTE','MAIN CHUTE':'MAIN CHUTE'}
 CP=[(a,b,"BUT THE CANOPY IS" if 'ROOF' in c else c,d) for a,b,c,d in CAPS]
 LB=[(7.2,8.8,'ENGINE','engine','ff7a2b',(180,150)),(11.2,14.2,'HANDLE','handle','ffe25a',(170,262)),(15,17.4,'CANOPY','canopy','8ff0ff',(190,100)),(17.8,19.4,'EXPLOSIVES','bolts','ff4fa8',(10,272)),
-(21.4,23.9,'CHARGE','charge','ffe25a',(10,268)),(28.0,31.2,'TAIL','tail','ff7a2b',(14,130)),(31.6,33.9,'ROCKET','rocket','ffe25a',(190,130)),(39.2,41.4,'MINI CHUTE','drogue','ffe25a',(14,110)),(42.6,44.6,'SEAT','seat','cfcfe8',(200,264))]
+(21.4,23.9,'CHARGE','charge','ffe25a',(10,268)),(28.0,31.2,'TAILS','tail','ff7a2b',(212,140)),(31.6,33.9,'ROCKET','rocket','ffe25a',(190,130)),(39.2,41.4,'MINI CHUTE','drogue','ffe25a',(14,110)),(42.6,44.6,'SEAT','seat','cfcfe8',(200,264))]
 def grade(im,t,n):
     a=np.asarray(im,np.float32);l=a.mean(2,keepdims=True);a=np.clip(l+(a-l)*1.22,0,255);a=np.clip((a-128)*1.06+128,0,255)
     if 4.8<t<6.4:
